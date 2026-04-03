@@ -2,6 +2,8 @@
 
 A browser-based audio visualizer with multiple rendering modes, real-time audio analysis, and video recording. Part of the ToneParadise project.
 
+**[Live Demo](https://paulmvpbuild.github.io/toneparadise-visualizer/)**
+
 ## Features
 
 ### Audio Sources
